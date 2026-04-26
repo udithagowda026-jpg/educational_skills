@@ -1,1 +1,1 @@
-# educational_skills
+I am happy to share my new project, Educational Skills. This project is created to help students and beginners improve their knowledge and career skills. It includes features like learning SQL, learning Python, resume preparation, and skill development resources. The main goal of this project is to make learning simple, useful, and easy for everyone. More features will be added in the future.# educational_skills
